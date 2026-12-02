@@ -4,9 +4,9 @@
     fr: "Accueil"
   link: /index.html
 - name:
-    en: "RISM Editorial Center"
-    de: "RISM Zentralredaktion"
-    fr: "RISM Editorial Center"
+    en: "RISM Editorial Network"
+    de: "RISM Editorial Network"
+    fr: "RISM Editorial Network"
   link: https://rism.info
   blank: true
 - name:
